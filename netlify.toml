@@ -1,0 +1,11 @@
+# Netlify configuration files are in each PWA directory:
+# - rider-pwa/netlify.toml
+# - driver-pwa/netlify.toml  
+# - admin-pwa/netlify.toml
+# 
+# Each Netlify site should have Base directory set to its respective PWA folder
+# and will read its own netlify.toml file
+# 
+# This root netlify.toml is kept for reference but should not override
+# individual PWA configurations
+
